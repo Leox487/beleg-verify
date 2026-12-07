@@ -1,0 +1,6 @@
+{
+  "rule": "sha256-file-identity",
+  "leafHash": "545c38b0922de19734fbffde62792c37c2aef6a3216cfa472449173165220f7d",
+  "rootHash": "545c38b0922de19734fbffde62792c37c2aef6a3216cfa472449173165220f7d",
+  "steps": []
+}

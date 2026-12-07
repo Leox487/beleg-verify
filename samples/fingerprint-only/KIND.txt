@@ -1,0 +1,3 @@
+Fingerprint only, Bitcoin-confirmed.
+
+manifest.hasBytes is false and anchorStatus is confirmed (Bitcoin block 979075). The file bytes were not retained. The proof shows that this fingerprint was anchored. It does not reproduce what the file said.

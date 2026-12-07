@@ -1,0 +1,3 @@
+Content-backed, Bitcoin-confirmed.
+
+manifest.hasBytes is true and anchorStatus is confirmed (Bitcoin block 972294). record.json is the retained file: four newline bytes, which is the exact body that was hashed. This is not a full dataset export.
