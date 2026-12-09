@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "opentimestamps": "^0.4.9"
+  },
+  "name": "beleg-verify",
+  "version": "1.0.0",
+  "description": "Beleg watches public data files, hashes the raw download, and anchors that fingerprint with OpenTimestamps so a later change can be checked against Bitcoin. The site is [belegapp.com](https://www.belegapp.com). Notable changes are listed at [belegapp.com/changes](https://www.belegapp.com/changes) and in the public feeds [feed.json](https://www.belegapp.com/feed.json) and [feed.xml](https://www.belegapp.com/feed.xml).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
